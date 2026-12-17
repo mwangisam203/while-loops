@@ -167,3 +167,12 @@ if i < len(values):
 else:
     print("Not found")
 
+# 20. Wrap a repeated while-loop task in a function.
+def print_countdown(start):
+    while start > 0:
+        print(start)
+        start -= 1
+    print("Done")
+
+print_countdown(3)
+
