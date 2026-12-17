@@ -54,3 +54,12 @@ while i < len(colors):
     print(i, colors[i])
     i += 1
 
+# 08. Use break when you have found what you need.
+numbers = [4, 7, 9, 12]
+i = 0
+while i < len(numbers):
+    if numbers[i] == 9:
+        print("Found 9")
+        break
+    i += 1
+
