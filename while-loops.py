@@ -176,3 +176,12 @@ def print_countdown(start):
 
 print_countdown(3)
 
+# 21. Practice: build a sum by doubling each step.
+# Start at 1 and double until the value passes 20.
+value = 1
+total = 0
+while value <= 20:
+    total += value
+    value *= 2
+print("Sum of 1, 2, 4, 8, 16:", total)
+
