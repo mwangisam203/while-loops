@@ -141,3 +141,10 @@ while i < len(numbers):
 else:
     print("5 was not in the list")
 
+# 17. Make sure every loop can eventually become false.
+# Updating i is what lets this loop finish.
+i = 0
+while i < 3:
+    print(i)
+    i += 1  # Without this update, i stays 0 forever.
+
