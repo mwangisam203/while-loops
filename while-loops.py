@@ -39,3 +39,10 @@ while number <= 8:
     print(number)
     number += 2
 
+# 06. Use len() when walking through a list by index.
+fruits = ["apple", "banana", "cherry"]
+i = 0
+while i < len(fruits):
+    print(fruits[i])
+    i += 1
+
