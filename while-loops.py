@@ -17,3 +17,10 @@ while i <= 5:
     print(i)
     i += 1
 
+# 03. Use += 1 to make the counter easier to read.
+# This is the short form of: i = i + 1
+i = 0
+while i < 3:
+    print("step", i)
+    i += 1
+
