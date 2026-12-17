@@ -83,3 +83,12 @@ while i < len(fruits):
         continue
     print(fruit)
 
+# 11. Keep a running total in a separate variable.
+prices = [3, 5, 2]
+total = 0
+i = 0
+while i < len(prices):
+    total += prices[i]
+    i += 1
+print("Total:", total)
+
