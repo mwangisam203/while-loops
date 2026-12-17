@@ -10,3 +10,10 @@ while i < 5:
     print(i)
     i += 1
 
+# 02. Use <= when the last number should be included.
+# < stops before 5; <= includes 5.
+i = 1
+while i <= 5:
+    print(i)
+    i += 1
+
