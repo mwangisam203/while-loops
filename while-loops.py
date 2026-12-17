@@ -155,3 +155,15 @@ while attempts < 3:
     attempts += 1
 print("Retry limit reached")
 
+# 19. Combine a condition with a useful stopping limit.
+# Stop when the target appears, or when the list runs out.
+values = [3, 6, 9, 12]
+target = 9
+i = 0
+while i < len(values) and values[i] != target:
+    i += 1
+if i < len(values):
+    print("Found at index", i)
+else:
+    print("Not found")
+
