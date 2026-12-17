@@ -119,3 +119,13 @@ while row <= 2:
         column += 1
     row += 1
 
+# 15. Use a flag when the stopping condition is found inside the loop.
+numbers = [2, 4, 7, 8]
+found_odd = False
+i = 0
+while i < len(numbers) and not found_odd:
+    if numbers[i] % 2 == 1:
+        found_odd = True
+    i += 1
+print("Found an odd number:", found_odd)
+
