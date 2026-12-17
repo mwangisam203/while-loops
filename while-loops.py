@@ -102,3 +102,10 @@ while i < len(scores):
     i += 1
 print("Perfect scores:", count)
 
+# 13. Walk through text one character at a time.
+word = "loop"
+i = 0
+while i < len(word):
+    print(word[i])
+    i += 1
+
