@@ -129,3 +129,15 @@ while i < len(numbers) and not found_odd:
     i += 1
 print("Found an odd number:", found_odd)
 
+# 16. Use while-else for a search that did not break.
+# The else block runs only if the loop finishes without break.
+numbers = [2, 4, 6]
+i = 0
+while i < len(numbers):
+    if numbers[i] == 5:
+        print("Found it")
+        break
+    i += 1
+else:
+    print("5 was not in the list")
+
