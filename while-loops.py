@@ -148,3 +148,10 @@ while i < 3:
     print(i)
     i += 1  # Without this update, i stays 0 forever.
 
+# 18. Limit retries with a counter.
+attempts = 0
+while attempts < 3:
+    print("Attempt", attempts + 1)
+    attempts += 1
+print("Retry limit reached")
+
