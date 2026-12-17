@@ -109,3 +109,13 @@ while i < len(word):
     print(word[i])
     i += 1
 
+# 14. Put one loop inside another for rows and columns.
+# The inner counter starts over for every row.
+row = 1
+while row <= 2:
+    column = 1
+    while column <= 3:
+        print(row, column)
+        column += 1
+    row += 1
+
