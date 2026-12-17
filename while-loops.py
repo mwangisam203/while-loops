@@ -24,3 +24,11 @@ while i < 3:
     print("step", i)
     i += 1
 
+# 04. Count down by moving toward the stopping point.
+# A countdown needs a decreasing counter and a matching condition.
+seconds = 3
+while seconds > 0:
+    print(seconds)
+    seconds -= 1
+print("Go!")
+
