@@ -63,3 +63,12 @@ while i < len(numbers):
         break
     i += 1
 
+# 09. Use continue to skip one item.
+# Move past 3 without printing it.
+i = 0
+while i < 6:
+    i += 1
+    if i == 3:
+        continue
+    print(i)
+
