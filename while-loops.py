@@ -46,3 +46,11 @@ while i < len(fruits):
     print(fruits[i])
     i += 1
 
+# 07. Check the item before moving to the next index.
+# The index starts at 0, so it points at the first item.
+colors = ["red", "green", "blue"]
+i = 0
+while i < len(colors):
+    print(i, colors[i])
+    i += 1
+
