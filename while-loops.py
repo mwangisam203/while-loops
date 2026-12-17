@@ -72,3 +72,14 @@ while i < 6:
         continue
     print(i)
 
+# 10. Advance the index before continue.
+# If continue runs, the index still has to change or the loop gets stuck.
+fruits = ["apple", "banana", "cherry"]
+i = 0
+while i < len(fruits):
+    fruit = fruits[i]
+    i += 1
+    if fruit == "banana":
+        continue
+    print(fruit)
+
