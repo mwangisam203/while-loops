@@ -92,3 +92,13 @@ while i < len(prices):
     i += 1
 print("Total:", total)
 
+# 12. Count matches without changing the list.
+scores = [8, 10, 6, 10]
+count = 0
+i = 0
+while i < len(scores):
+    if scores[i] == 10:
+        count += 1
+    i += 1
+print("Perfect scores:", count)
+
