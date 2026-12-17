@@ -32,3 +32,10 @@ while seconds > 0:
     seconds -= 1
 print("Go!")
 
+# 05. Choose the step size to skip numbers.
+# Add 2 each time to visit only the even numbers.
+number = 0
+while number <= 8:
+    print(number)
+    number += 2
+
