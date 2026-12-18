@@ -16,3 +16,4 @@ Each file is a small, standalone Python example. Run one file at a time with `py
 | [31_two_lists.py](31_two_lists.py) | Walk through two lists together |
 | [32_two_conditions.py](32_two_conditions.py) | Combine index and item checks |
 | [33_row_totals.py](33_row_totals.py) | Reset an inner counter for each row |
+| [34_find_negative.py](34_find_negative.py) | Use a flag to remember what you found |
