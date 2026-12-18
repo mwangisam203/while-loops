@@ -5,3 +5,4 @@ Each file is a small, standalone Python example. Run one file at a time with `py
 | Lesson | What it shows |
 | --- | --- |
 | [22_countdown.py](22_countdown.py) | Count down to zero |
+| [23_step_by_three.py](23_step_by_three.py) | Choose a useful step size |
