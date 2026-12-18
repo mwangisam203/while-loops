@@ -20,3 +20,4 @@ Each file is a small, standalone Python example. Run one file at a time with `py
 | [35_halve_until_small.py](35_halve_until_small.py) | Repeat a calculation until it reaches a limit |
 | [36_read_in_chunks.py](36_read_in_chunks.py) | Process a list in small groups |
 | [37_count_above.py](37_count_above.py) | Put a reusable loop in a function |
+| [38_even_sum_practice.py](38_even_sum_practice.py) | Practice: sum the even numbers |
