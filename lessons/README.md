@@ -1,0 +1,7 @@
+# More while-loop lessons
+
+Each file is a small, standalone Python example. Run one file at a time with `python3 lessons/FILE.py`. The explanation at the top describes the idea shown in its code.
+
+| Lesson | What it shows |
+| --- | --- |
+| [22_countdown.py](22_countdown.py) | Count down to zero |
