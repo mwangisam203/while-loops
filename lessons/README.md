@@ -15,3 +15,4 @@ Each file is a small, standalone Python example. Run one file at a time with `py
 | [30_build_new_list.py](30_build_new_list.py) | Build a new list while looping |
 | [31_two_lists.py](31_two_lists.py) | Walk through two lists together |
 | [32_two_conditions.py](32_two_conditions.py) | Combine index and item checks |
+| [33_row_totals.py](33_row_totals.py) | Reset an inner counter for each row |
