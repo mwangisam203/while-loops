@@ -14,3 +14,4 @@ Each file is a small, standalone Python example. Run one file at a time with `py
 | [29_largest_number.py](29_largest_number.py) | Find the largest value |
 | [30_build_new_list.py](30_build_new_list.py) | Build a new list while looping |
 | [31_two_lists.py](31_two_lists.py) | Walk through two lists together |
+| [32_two_conditions.py](32_two_conditions.py) | Combine index and item checks |
