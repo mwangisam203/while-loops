@@ -10,3 +10,4 @@ Each file is a small, standalone Python example. Run one file at a time with `py
 | [25_sentinel_value.py](25_sentinel_value.py) | Stop at a sentinel value |
 | [26_search_else.py](26_search_else.py) | Tell whether a search succeeded |
 | [27_remove_items.py](27_remove_items.py) | Avoid skipping items when removing |
+| [28_walk_backwards.py](28_walk_backwards.py) | Walk through a list backwards |
