@@ -13,3 +13,4 @@ Each file is a small, standalone Python example. Run one file at a time with `py
 | [28_walk_backwards.py](28_walk_backwards.py) | Walk through a list backwards |
 | [29_largest_number.py](29_largest_number.py) | Find the largest value |
 | [30_build_new_list.py](30_build_new_list.py) | Build a new list while looping |
+| [31_two_lists.py](31_two_lists.py) | Walk through two lists together |
