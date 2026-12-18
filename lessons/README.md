@@ -8,3 +8,4 @@ Each file is a small, standalone Python example. Run one file at a time with `py
 | [23_step_by_three.py](23_step_by_three.py) | Choose a useful step size |
 | [24_running_total.py](24_running_total.py) | Build a running total |
 | [25_sentinel_value.py](25_sentinel_value.py) | Stop at a sentinel value |
+| [26_search_else.py](26_search_else.py) | Tell whether a search succeeded |
