@@ -33,3 +33,4 @@ Each file is a small, standalone Python example. Run one file at a time with `py
 | [48_last_match.py](48_last_match.py) | Remember the most recent matching index |
 | [49_update_in_place.py](49_update_in_place.py) | Update list items without changing list length |
 | [50_minimum_and_maximum.py](50_minimum_and_maximum.py) | Track a minimum and maximum together |
+| [51_sum_digits.py](51_sum_digits.py) | Process one digit at a time |
