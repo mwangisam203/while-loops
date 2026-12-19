@@ -23,3 +23,4 @@ Each file is a small, standalone Python example. Run one file at a time with `py
 | [38_even_sum_practice.py](38_even_sum_practice.py) | Practice: sum the even numbers |
 | [39_count_positives.py](39_count_positives.py) | Count values that pass a check |
 | [40_continue_safely.py](40_continue_safely.py) | Skip values without getting stuck |
+| [41_compare_neighbors.py](41_compare_neighbors.py) | Compare each item with its neighbor |
