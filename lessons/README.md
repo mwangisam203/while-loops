@@ -22,3 +22,4 @@ Each file is a small, standalone Python example. Run one file at a time with `py
 | [37_count_above.py](37_count_above.py) | Put a reusable loop in a function |
 | [38_even_sum_practice.py](38_even_sum_practice.py) | Practice: sum the even numbers |
 | [39_count_positives.py](39_count_positives.py) | Count values that pass a check |
+| [40_continue_safely.py](40_continue_safely.py) | Skip values without getting stuck |
