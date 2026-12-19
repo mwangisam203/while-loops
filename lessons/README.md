@@ -27,3 +27,4 @@ Each file is a small, standalone Python example. Run one file at a time with `py
 | [42_fibonacci.py](42_fibonacci.py) | Build values from the previous two |
 | [43_factorial.py](43_factorial.py) | Multiply an accumulator to build a factorial |
 | [44_reverse_text.py](44_reverse_text.py) | Build text from the end toward the start |
+| [45_palindrome.py](45_palindrome.py) | Compare matching positions from both ends |
