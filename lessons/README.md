@@ -30,3 +30,4 @@ Each file is a small, standalone Python example. Run one file at a time with `py
 | [45_palindrome.py](45_palindrome.py) | Compare matching positions from both ends |
 | [46_word_counts.py](46_word_counts.py) | Count repeated values in a dictionary |
 | [47_empty_list_guard.py](47_empty_list_guard.py) | Check for an empty list before indexing |
+| [48_last_match.py](48_last_match.py) | Remember the most recent matching index |
