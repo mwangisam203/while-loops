@@ -25,3 +25,4 @@ Each file is a small, standalone Python example. Run one file at a time with `py
 | [40_continue_safely.py](40_continue_safely.py) | Skip values without getting stuck |
 | [41_compare_neighbors.py](41_compare_neighbors.py) | Compare each item with its neighbor |
 | [42_fibonacci.py](42_fibonacci.py) | Build values from the previous two |
+| [43_factorial.py](43_factorial.py) | Multiply an accumulator to build a factorial |
