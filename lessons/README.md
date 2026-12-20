@@ -58,3 +58,4 @@ Each file is a small, standalone Python example. Run one file at a time with `py
 | [73_triangular_numbers.py](73_triangular_numbers.py) | Build a sequence from a running total |
 | [74_greatest_common_divisor.py](74_greatest_common_divisor.py) | Repeat remainders to find a common divisor |
 | [75_digit_count.py](75_digit_count.py) | Count digits by removing the last one |
+| [76_reverse_number.py](76_reverse_number.py) | Build a number from its last digits |
