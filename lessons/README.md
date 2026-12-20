@@ -61,3 +61,4 @@ Each file is a small, standalone Python example. Run one file at a time with `py
 | [76_reverse_number.py](76_reverse_number.py) | Build a number from its last digits |
 | [77_case_insensitive_search.py](77_case_insensitive_search.py) | Compare text without worrying about letter case |
 | [78_drain_queue.py](78_drain_queue.py) | Process items until a queue is empty |
+| [79_insert_sorted.py](79_insert_sorted.py) | Insert a value in sorted order |
