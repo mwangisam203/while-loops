@@ -52,3 +52,4 @@ Each file is a small, standalone Python example. Run one file at a time with `py
 | [67_count_spaces.py](67_count_spaces.py) | Count a particular character in text |
 | [68_dictionary_keys.py](68_dictionary_keys.py) | Walk through dictionary keys by index |
 | [69_numbered_names.py](69_numbered_names.py) | Create labels while building a list |
+| [70_multiplication_row.py](70_multiplication_row.py) | Print one row of a multiplication table |
