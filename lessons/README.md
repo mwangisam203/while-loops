@@ -54,3 +54,4 @@ Each file is a small, standalone Python example. Run one file at a time with `py
 | [69_numbered_names.py](69_numbered_names.py) | Create labels while building a list |
 | [70_multiplication_row.py](70_multiplication_row.py) | Print one row of a multiplication table |
 | [71_running_balance.py](71_running_balance.py) | Track a balance through changes |
+| [72_running_average.py](72_running_average.py) | Update an average as values arrive |
