@@ -63,3 +63,4 @@ Each file is a small, standalone Python example. Run one file at a time with `py
 | [78_drain_queue.py](78_drain_queue.py) | Process items until a queue is empty |
 | [79_insert_sorted.py](79_insert_sorted.py) | Insert a value in sorted order |
 | [80_merge_sorted.py](80_merge_sorted.py) | Merge two sorted lists |
+| [81_prefix_totals.py](81_prefix_totals.py) | Save the total after every item |
