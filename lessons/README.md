@@ -66,3 +66,4 @@ Each file is a small, standalone Python example. Run one file at a time with `py
 | [81_prefix_totals.py](81_prefix_totals.py) | Save the total after every item |
 | [82_adjacent_gaps.py](82_adjacent_gaps.py) | Measure the gap between neighboring values |
 | [83_find_repeated_letter.py](83_find_repeated_letter.py) | Stop when neighboring characters match |
+| [84_parentheses_balance.py](84_parentheses_balance.py) | Track opening and closing symbols |
