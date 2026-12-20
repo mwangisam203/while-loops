@@ -36,3 +36,4 @@ Each file is a small, standalone Python example. Run one file at a time with `py
 | [51_sum_digits.py](51_sum_digits.py) | Process one digit at a time |
 | [52_mean_practice.py](52_mean_practice.py) | Practice: calculate an average |
 | [53_stop_before_limit.py](53_stop_before_limit.py) | Stop before an upper limit |
+| [54_one_based_labels.py](54_one_based_labels.py) | Make one-based labels from a zero-based index |
