@@ -45,3 +45,4 @@ Each file is a small, standalone Python example. Run one file at a time with `py
 | [60_first_match.py](60_first_match.py) | Stop at the first matching item |
 | [61_first_above_limit.py](61_first_above_limit.py) | Find the first value above a limit |
 | [62_stop_at_word.py](62_stop_at_word.py) | Stop when a marker word appears |
+| [63_all_nonnegative.py](63_all_nonnegative.py) | Check that every value passes |
