@@ -55,3 +55,4 @@ Each file is a small, standalone Python example. Run one file at a time with `py
 | [70_multiplication_row.py](70_multiplication_row.py) | Print one row of a multiplication table |
 | [71_running_balance.py](71_running_balance.py) | Track a balance through changes |
 | [72_running_average.py](72_running_average.py) | Update an average as values arrive |
+| [73_triangular_numbers.py](73_triangular_numbers.py) | Build a sequence from a running total |
