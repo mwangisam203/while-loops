@@ -41,3 +41,4 @@ Each file is a small, standalone Python example. Run one file at a time with `py
 | [56_count_back_by_two.py](56_count_back_by_two.py) | Count backwards in larger steps |
 | [57_sum_odd_values.py](57_sum_odd_values.py) | Add only values that match a condition |
 | [58_count_letters.py](58_count_letters.py) | Count letters in a word |
+| [59_count_vowels.py](59_count_vowels.py) | Count selected characters |
