@@ -48,3 +48,4 @@ Each file is a small, standalone Python example. Run one file at a time with `py
 | [63_all_nonnegative.py](63_all_nonnegative.py) | Check that every value passes |
 | [64_any_long_word.py](64_any_long_word.py) | Check whether any item passes |
 | [65_check_sorted.py](65_check_sorted.py) | Check whether values stay in order |
+| [66_minimum_value.py](66_minimum_value.py) | Find the smallest value |
